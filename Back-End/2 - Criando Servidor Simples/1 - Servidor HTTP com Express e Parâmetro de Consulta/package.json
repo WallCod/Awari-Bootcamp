@@ -1,0 +1,19 @@
+{
+  "name": "servidor-http-com-express-com-parametro-de-consulta",
+  "version": "0.0.1",
+  "description": "Primeiro projeto utilizando Node.js",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon .",
+    "prod": "node .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "\"Wallax Figueiredo (https://github.com/WallCod)",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
